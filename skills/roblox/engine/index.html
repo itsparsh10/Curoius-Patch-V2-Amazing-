@@ -1,0 +1,40 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Roblox Reel Preview</title>
+<style>
+@font-face{font-family:'InterTight';font-weight:800;src:url(fonts/inter-tight-latin-800-normal.woff2) format('woff2')}
+@font-face{font-family:'Poppins';font-weight:600;src:url(fonts/poppins-latin-600-normal.woff2) format('woff2')}
+*{box-sizing:border-box;margin:0;padding:0}
+html,body{width:720px;height:1280px;overflow:hidden;background:#86c5ff;font-family:'InterTight',sans-serif}
+#stage{position:relative;width:720px;height:1280px;overflow:hidden}
+#stage canvas{display:block;width:720px;height:1280px}
+#robuxHud{position:absolute;right:74px;top:156px;display:none;align-items:center;gap:10px;
+  padding:8px 18px;border-radius:999px;background:rgba(15,23,42,0.86);border:3px solid #1A111E;
+  font:800 28px/1 'InterTight',sans-serif;color:#fff;box-shadow:0 4px 0 rgba(26,17,30,0.4)}
+#robuxHud .coin{width:22px;height:22px;border-radius:5px;background:#FACC15;border:3px solid #1A111E;transform:rotate(12deg)}
+#dayTag{position:absolute;left:50%;top:155px;transform:translateX(-50%);display:none;
+  font:800 60px/1 'InterTight',sans-serif;color:#FACC15;letter-spacing:0.02em;
+  -webkit-text-stroke:12px #1A111E;paint-order:stroke fill;text-shadow:0 6px 0 #1A111E}
+#impactTag{position:absolute;left:50%;top:225px;transform:translateX(-50%) rotate(-4deg);display:none;
+  font:800 64px/1 'InterTight',sans-serif;color:#FACC15;letter-spacing:0.02em;
+  -webkit-text-stroke:14px #1A111E;paint-order:stroke fill;text-shadow:0 6px 0 #1A111E}
+#cap{position:absolute;left:50%;bottom:285px;transform:translateX(-50%);width:620px;text-align:center;
+  font:800 54px/1.08 'InterTight',sans-serif;color:#fff;letter-spacing:-0.01em;pointer-events:none;
+  -webkit-text-stroke:12px #1A111E;paint-order:stroke fill;
+  text-shadow:0 6px 0 #1A111E,0 10px 22px rgba(20,16,32,0.4)}
+#fade{position:absolute;inset:0;background:#000;opacity:0;pointer-events:none}
+#hud{position:absolute;top:12px;left:14px;font:600 13px/1.2 'Poppins',monospace;color:#fff;opacity:0.65;
+  text-shadow:0 1px 3px #000;pointer-events:none}
+</style>
+<script type="importmap">{"imports":{"three":"./vendor/three/three.module.js"}}</script>
+</head><body>
+<div id="stage">
+  <div id="robuxHud"><div class="coin"></div><span id="robuxVal">0</span></div>
+  <div id="dayTag"></div>
+  <div id="impactTag"></div>
+  <div id="cap"></div>
+  <div id="fade"></div>
+  <div id="hud"></div>
+</div>
+<script type="module" src="./src/main.js"></script>
+</body></html>

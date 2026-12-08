@@ -1,103 +1,123 @@
-# Claude animation skills
+<div align="center">
 
-Skills for Claude Code that make animations for reels, with no footage needed. You type `/map-route home to the gym, 2.8 km` and Claude writes the spec, renders the animation on your own computer and checks it against Instagram's safe area.
+# 🧵 Curious Patch — Characters, Worlds, Branding & Shorts Engine
 
-![The six skills, one frame each](docs/skills.jpg)
+**A complete, code-driven 2D/3D Roblox-style animated Shorts studio (`1080×1920`)** — featuring a locked original family cast, layered parallax sets, a custom stitched UI kit, Cocomelon-inspired channel branding, and a voice-aligned rendering pipeline.
 
-| Skill | What it makes | Try it with |
-|---|---|---|
-| `/zach-d-films` | **A 3D cartoon "what if" explainer.** Cartoon people, props and effects built in three.js, slow-motion impacts, a red force ripple and captions timed to your voiceover. Comes with a finished 29 s example to build from. | `Could ancient armour stop an arrow?` |
-| `/stick-figure` | **A stick-figure explainer reel.** A bright cartoon world, stick people with big faces, whip transitions, 1 to 2 word captions, and music and sound effects made in code. Comes with a finished 37 s example. | `Why did pirates wear eye patches?` |
-| `/minimalistic-graphics` | **Black-and-white line art.** Hairline steps rise, one white dot hops up them and gets an orbit at the top, with one quiet line of text. | `Every step feels small until you look back` |
-| `/map-route` | **A 3D map route.** A white city, a route that draws itself while the camera follows, a pin drop, an ETA that counts down and a destination card. | `Home to the gym, 2.8 km` |
-| `/breakdown` | **A 3D exploded view.** A phone comes apart layer by layer, and every part gets a leader line and a label. | `My phone, every part labelled` |
-| `/graph` | **A minimal line graph.** A smooth line draws itself, and one big number counts up with its tip. Black on white, or white on black. | `0 to 100K followers in 9 months` |
+[![Channel Banner](skills/curious-patch/branding/out/banner_final_v5.png)](skills/curious-patch/branding/out/banner_final_v5.png)
 
-See them moving: **[novitckii.com/resources/animation-skills](https://novitckii.com/resources/animation-skills/)**
+</div>
 
-### 5 animation styles (new)
+---
 
-![The five styles, one frame each: low-poly, minecraft, zach-3d-films, kurzgesagt, dan-koe](docs/five-styles.jpg)
+## 🏆 Finalized Channel Branding
 
-| Skill | What it makes | Try it with |
-|---|---|---|
-| `/low-poly` | **PS1-era low-poly 3D.** Chunky pixels, wobbly vertices, dithering and small yellow captions. The built-in scene: a dog waits on a station platform, a train comes and goes, and he is still there in the snow. | `The dog who waited at the station for 10 years` |
-| `/minecraft` | **A blocky voxel build.** A cottage builds itself block by block on a grassy hill, the chimney slams in and the windows light up. Every texture is drawn in code. | `Build a tiny cottage block by block` |
-| `/zach-3d-films` | **The 3D cartoon explainer.** The same engine as `/zach-d-films`, under the name from the reel. | `Could ancient armour stop an arrow?` |
-| `/kurzgesagt` | **Flat-vector space.** Glowing planets with a dark crescent, twinkling stars and bright label tags. The built-in scene stacks every planet, to scale, between Earth and the Moon. | `Do all the planets fit between Earth and the Moon?` |
-| `/dan-koe` | **Black-and-white line art.** One dot grows into a hairline tree that splits in two at every step, and the tips light up. | `One choice, then the next` |
+Designed with **Cocomelon-inspired Primary-Triad color psychology** for instant mobile & Dark Mode contrast, strict YouTube multi-ratio safe zones, and 100% locked character rigs.
 
-See them moving: **[novitckii.com/resources/animation-styles](https://novitckii.com/resources/animation-styles/)**
+| Finalized Channel Logo (`1000×1000` PNG) | Finalized YouTube Banner (`2560×1440` PNG) |
+| :---: | :---: |
+| <img src="skills/curious-patch/branding/out/logo_berry.png" width="240" alt="Curious Patch Final Logo - Berry Sunburst" /> | <img src="skills/curious-patch/branding/out/banner_final_v5.png" width="520" alt="Curious Patch Final Banner V5" /> |
+| **`logo_berry.png`** — Berry Sunburst (`#FF3B6B` / `#E11D48`) + `#FDA4AF` radial glow, glossy Sunshine Gold stitched patch (`18px` white sticker border), Cobalt Blue Pip (`#2563EB`) with sparkling eyes. | **`banner_final_v5.png`** — `1546×423` mobile safe zone centered (`CURIOUS PATCH` + `NEW ROBLOX STORIES EVERY WEEK!` + `#FF3B5C` `SUBSCRIBE` + Mom, Dad, Pip, Mina, Button), `PATCH SHOP` & `QUILT OBBY` + `h0llow` in desktop wings. |
 
-## Install
+### 📐 Multi-Ratio Banner Verification (`banner_v5_verify_sheet.jpg`)
+Verified across **YouTube Desktop (`~2100×423`)**, **Full Desktop (`2560×423`)**, **Mobile Safe Zone (`1546×423`)**, and **TV Full (`2560×1440`)**:
 
-You need macOS or Linux with **ffmpeg**, **Node.js 18+** and **Python 3.9+**.
+![Banner V5 Crop Verification](skills/curious-patch/branding/out/banner_v5_verify_sheet.jpg)
+
+---
+
+## 🎨 Main 5 Logo Variants & Exploration Sheets
+
+All 5 core logo background variants keep Pip's pose, sparkling eyes, cobalt hoodie, Sunshine Gold stitched patch, `18px` white sticker border, and 4 sparkles identical — tested at full `1000×1000` and `10%` YouTube Light/Dark Mode sizes:
+
+| 1 · Berry (**Finalized**) | 2 · Sunset Coral-Orange | 3 · Patch-Park Green | 4 · Grape Purple | 5 · Tropical Turquoise |
+| :---: | :---: | :---: | :---: | :---: |
+| <img src="skills/curious-patch/branding/out/logo_berry.png" width="150" /> | <img src="skills/curious-patch/branding/out/logo_final.png" width="150" /> | <img src="skills/curious-patch/branding/out/logo_final_green.png" width="150" /> | <img src="skills/curious-patch/branding/out/logo_purple.png" width="150" /> | <img src="skills/curious-patch/branding/out/logo_turquoise.png" width="150" /> |
+| `#FF3B6B` / `#E11D48` | `#FF7A00` / `#FF4D5A` | `#2EE66B` / `#16B84D` | `#9333EA` / `#6D28D9` | `#06B6D4` / `#0891B2` |
+
+- **Background Comparison Grids:** [`logo_bg_variants_sheet.jpg`](skills/curious-patch/branding/out/logo_bg_variants_sheet.jpg) · [`logo_bg_variants_batch2_sheet.jpg`](skills/curious-patch/branding/out/logo_bg_variants_batch2_sheet.jpg)
+- **Viral Emotion Logo Sheet:** [`logo_emotions_sheet.jpg`](skills/curious-patch/branding/out/logo_emotions_sheet.jpg) (Shocked, Glossy Joy, Sly Smirk, Curious?!, Starry Hype)
+
+---
+
+## 📖 Design Bible & Reference Sheets (`skills/curious-patch/sheets/out/`)
+
+Every sheet below is rendered directly from the live HTML5 Canvas engine (`engine/web/*.js`) so what you see on the bible sheets is 100% identical to what renders in every episode.
+
+### 1. Cast Lineup (`01_cast_lineup.jpg`)
+The locked Patch Family (**Pip** `@PatchPlays`, **Mina** `@MinaStar`, **Mom** `@MomBoss`, **Dad** `@PixelDad`, **Leo** `@LeoBlox`, **Nana** `@NanaKnits`, **Button** the dog, and **h0llow** — the silent series mystery).
+
+![Cast Lineup](skills/curious-patch/sheets/out/01_cast_lineup.jpg)
+
+### 2. Acting & Chemistry Sheet (`02_acting_sheet.jpg`)
+Glossy two-highlight eyes, always-on brows, pooling tears, and signature family chemistry beats (Mina copying Pip, Pip shielding Mina, Day-5 hug, Dad jokes, Button stealing socks, `h0llow` cameos).
+
+![Acting Sheet](skills/curious-patch/sheets/out/02_acting_sheet.jpg)
+
+### 3. The World & Depth Rule (`03_world.jpg`)
+One house on Patch Lane (**Living Room**, **Kitchen**, **Pip's Room**, **Backyard**) + **Patch Park** (in-game world) + **Void Server**. Every shot enforces strict parallax depth: `Background → Characters → Blurred Foreground (6–7px) → Mood Grade → Screen-Space UI`.
+
+![World Sheet](skills/curious-patch/sheets/out/03_world.jpg)
+
+### 4. Custom Stitched UI Kit (`04_ui_kit.jpg`)
+Navy + gold dashed-stitch panels (`Lilita One` headers, `Fredoka` 28–34px+ body text, `Montserrat Black` captions): **Patch Notes**, **Quest Tracker**, **Chat Log**, **Light-Theme Friends Phone**, **Push Notification**, **Ban Screen**, **Screen Quiz**, **Trade Window**, **Sewn Day Cards**, **In-World Subscribe**, **Comments Sheet**, **Bug Hunt Reveal**, **Stitch Wipe**, **Pixel Glitch**, and **VHS `<< REWIND`**.
+
+![UI Kit](skills/curious-patch/sheets/out/04_ui_kit.jpg)
+
+### 5. Reference Gap & 14-Beat Storyboard (`00_reference_gap.jpg` & `05_sample_frames.jpg`)
+
+| Reference Gap Analysis | Sample 14-Beat Episode Storyboard |
+| :---: | :---: |
+| ![Reference Gap](skills/curious-patch/sheets/out/00_reference_gap.jpg) | ![Sample Frames](skills/curious-patch/sheets/out/05_sample_frames.jpg) |
+
+---
+
+## 🎬 Episode 1: *"What If Your Little Sister Could BAN You From Roblox?"*
+
+Rendered end-to-end in both **1.00x** (`41.20 s`) and **1.15x** (`36.00 s`) speeds, force-aligned word-for-word to the voiceover with automatic lip-sync (`talk()` + `amp.js`), `Montserrat Black` captions, 3-act music + SFX mixing, and QA-gated contact sheets.
+
+- **14-Beat QA Contact Sheet:** [`reels/ep01_sister_ban/ep01_sister_ban.snaps.jpg`](reels/ep01_sister_ban/ep01_sister_ban.snaps.jpg)
+- **1.00x Render (`41.20 s`, `1080×1920`, 30 fps):** [`reels/ep01_sister_ban/ep01_sister_ban.mp4`](reels/ep01_sister_ban/ep01_sister_ban.mp4)
+- **1.15x Render (`36.00 s`, `1080×1920`, 30 fps):** [`reels/ep01_sister_ban_1.15x/ep01_sister_ban_1.15x.mp4`](reels/ep01_sister_ban_1.15x/ep01_sister_ban_1.15x.mp4)
+
+![Episode 1 14-Beat QA Contact Sheet](reels/ep01_sister_ban/ep01_sister_ban.snaps.jpg)
+
+---
+
+## 🗂️ Repository Structure
+
+```text
+├── README.md
+├── kit/                                 # Shared Python voice-aligner + Playwright render deps
+├── skills/curious-patch/
+│   ├── SKILL.md                         # Skill entrypoint & hard rules
+│   ├── bible/                           # 01_BRAND .. 06_PRODUCTION design & QA rules
+│   ├── engine/
+│   │   ├── make.sh                      # End-to-end build: align -> cues -> audio mix -> parallel render -> mux
+│   │   ├── tools/                       # render.js (Playwright + FFmpeg) & snaps.sh (QA contact sheet)
+│   │   └── web/                         # lib.js, rig.js, env.js, props.js, ui.js, fx.js, main.js, fonts/
+│   ├── branding/                        # brand.js, render_brand.js + out/ (all logos, banners, sheets)
+│   ├── sheets/                          # sheets.js, render_sheets.js + out/ (00..05 design bible sheets)
+│   └── episode_template/                # Starter template (timeline.json, script.json, web/shots.js)
+└── reels/
+    ├── ep01_sister_ban/                 # Episode 1 (1.00x) MP4, snaps, timeline, shots.js
+    └── ep01_sister_ban_1.15x/           # Episode 1 (1.15x) MP4, natively re-aligned
+```
+
+---
+
+## ⚙️ Quick Commands
 
 ```bash
-brew install ffmpeg node        # if you don't have them
-git clone https://github.com/artemnovitckii/claude-animation-skills.git ~/claude-animation-skills
-cd ~/claude-animation-skills && ./install.sh
+# 1. Render all branding assets (logos, banners, comparison sheets)
+cd skills/curious-patch/branding && NODE_PATH=../../../kit/node_modules node render_brand.js
+
+# 2. Re-render design bible sheets after any engine edit
+cd skills/curious-patch/sheets && NODE_PATH=../../../kit/node_modules node render_sheets.js
+
+# 3. Generate 14-beat QA contact sheet for an episode (no audio needed)
+cd reels/ep01_sister_ban && bash ../../skills/curious-patch/engine/tools/snaps.sh
+
+# 4. Full end-to-end episode build (align -> mix -> parallel render -> mux)
+WORKERS=6 bash skills/curious-patch/engine/make.sh reels/ep01_sister_ban
 ```
-
-`install.sh` links every skill into `~/.claude/skills/` (so they show up as `/graph`, `/map-route` and so on) and runs the one-time setup. The setup installs three.js and Playwright into `kit/node_modules`, fetches GSAP and warms up HyperFrames.
-
-`/stick-figure` and `/zach-d-films` also need a free voice and word timings. They run on your computer, with no API key, and need about 1 GB of models, downloaded once:
-
-```bash
-./install.sh --voice
-```
-
-To update later, run `git pull && ./install.sh`.
-
-**It's also packaged as a Claude Code plugin.** Run these inside Claude Code:
-```
-/plugin marketplace add artemnovitckii/claude-animation-skills
-/plugin install animation-skills@claude-animation-skills
-```
-Plugin skills are namespaced (`/animation-skills:graph`). The git clone above is the route tested end to end.
-
-## Use
-
-Open Claude Code anywhere and ask:
-
-```
-/graph 0 to 100K followers in 9 months: 1.2K, 2.1K, 3.4K, 5K, 9K, 24K, 51K, 78K, 100K
-/map-route home to the gym, 2.8 km, 9 minutes
-/minimalistic-graphics every step feels small until you look back
-/breakdown my phone, label it like a joke
-/stick-figure why did pirates wear eye patches?
-/zach-d-films could ancient armour stop an arrow? (my voiceover is ~/Downloads/vo.m4a)
-/low-poly the dog who waited at the station for 10 years
-/minecraft build a tiny cottage block by block
-/kurzgesagt do all the planets fit between Earth and the Moon?
-/dan-koe one choice, then the next
-```
-
-**The quick ones** (`/graph`, `/minimalistic-graphics`, `/map-route`, `/breakdown`, `/dan-koe`, `/kurzgesagt`, `/low-poly`, `/minecraft`) work from a small JSON spec. Claude writes `name.graph.json`, runs the skill's `build.py`, and you get `name.graph.mp4` (1080x1920, 30 fps) plus `name.graph.sheet.jpg`, a contact sheet with Instagram's safe area marked. The 2D ones render in about 10 seconds, the 3D ones in about 1.5 minutes.
-
-**The two engines** (`/stick-figure`, `/zach-d-films`, also called `/zach-3d-films`) are full explainer reels. Claude copies the example project, writes the script with you, makes or takes the voiceover, times every caption to it, writes the shots in code, checks stills, and renders. Plan on a working session, not one command.
-
-## How it's built
-
-```
-skills/<name>/SKILL.md          what Claude follows: steps, the spec, taste rules
-skills/<name>/build.py          spec.json -> template.html -> HyperFrames -> mp4   (all the quick skills)
-skills/<name>/template.html     the animation (GSAP, or three.js for the 3D ones)
-skills/stick-figure/engine/     canvas engine, voice + timing tools, make.sh, and the pirate reel as the template
-skills/zach-d-films/engine/     three.js engine (people, props, effects, renderer) and the armour short as the example
-kit/anim.py                     shared: fill a template, render, snapshots, contact sheet
-kit/words.py                    word timings for a voiceover (Parakeet, on your computer)
-kit/setup.sh                    one-time setup
-```
-
-To add a quick skill, copy a folder like `skills/graph`, change `template.html` (read the spec from `const SPEC = __SPEC__`) and its `DEFAULTS` in `build.py`, then run `./install.sh` again.
-
-## Credits
-
-- [HyperFrames](https://github.com/heygen-com/hyperframes) by HeyGen renders the quick skills.
-- [three.js](https://threejs.org) draws the 3D, [GSAP](https://gsap.com) drives the 2D animation and [Playwright](https://playwright.dev) runs the engines' headless Chrome. They are installed at setup, not included here.
-- The free voice is [Kokoro](https://github.com/thewh1teagle/kokoro-onnx) and the word timings come from NVIDIA's Parakeet through [sherpa-onnx](https://github.com/k2-fsa/sherpa-onnx). The models are downloaded at setup, not included here.
-- The fonts are Inter, Inter Tight, Poppins, JetBrains Mono, Montserrat and Lora, all under the SIL Open Font License.
-- `/zach-d-films` is named after the style of short it makes. It isn't affiliated with Zack D. Films.
-
-Made by [Artem Novitckii](https://novitckii.com). MIT licensed.

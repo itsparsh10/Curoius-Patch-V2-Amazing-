@@ -1,0 +1,25 @@
+{
+  "title": "What if your little sister could BAN you from Roblox?",
+  "emotion": "sibling loyalty: being ignored by someone who looks up to you",
+  "want_vs_risk": "Pip wants to play alone; he risks losing the one person who always wants to play with him",
+  "duration_target_s": 46,
+  "bug": { "where": "pipRoom", "what": "poster", "label": "POSTER IS UPSIDE DOWN", "first_seen_s": 2.0 },
+  "hollow": { "where": "patchPark", "s": 9.0 },
+  "patch_notes_version": "v1.0 -> v2.0",
+  "beats": [
+    { "id": "hook",     "act": 1, "t0": 0.0,  "t1": 2.0,  "location": "pipRoom",   "mood": "evening", "shot": "close-up", "cast": { "mina": "smug, brows one" },             "ui": ["uiBtn BAN"],              "sfx": ["click", "stamp"], "caption": "BANNED.",  "snap": 1.2 },
+    { "id": "setup",    "act": 1, "t0": 2.0,  "t1": 6.0,  "location": "pipRoom",   "mood": "day",     "shot": "wide",     "cast": { "pip": "phone, flat", "mina": "shy, sad well" }, "ui": ["chatLog"],                "sfx": ["pop"],            "caption": "not now",  "snap": 4.0 },
+    { "id": "rule",     "act": 1, "t0": 6.0,  "t1": 9.0,  "location": "pipRoom",   "mood": "night",   "shot": "medium",   "cast": { "mina": "armsUp, star eyes" },          "ui": ["patchNotes v1.0", "pixelGlitch"], "sfx": ["glitch", "sparkle"], "caption": "ADMIN", "snap": 7.4 },
+    { "id": "day1",     "act": 2, "t0": 9.0,  "t1": 12.0, "location": "patchPark", "mood": "day",     "shot": "wide",     "cast": { "pip": "walk, grin", "leo": "wave" },      "ui": ["dayTitle DAY 1"],         "sfx": ["title"],          "caption": "one game", "snap": 10.0 },
+    { "id": "ban1",     "act": 2, "t0": 12.0, "t1": 16.0, "location": "patchPark", "mood": "day",     "shot": "medium",   "cast": { "pip": "panic, scream" },               "ui": ["banScreen"],              "sfx": ["error", "crash"], "caption": "BANNED",   "snap": 13.0 },
+    { "id": "escalate", "act": 2, "t0": 16.0, "t1": 20.0, "location": "livingRoom","mood": "day",     "shot": "phone",    "cast": {},                                          "ui": ["phoneFrame Friends", "friendList (all BANNED)"], "sfx": ["pop x3"], "caption": "EVERYONE", "snap": 18.0 },
+    { "id": "trade",    "act": 2, "t0": 20.0, "t1": 24.0, "location": "pipRoom",   "mood": "day",     "shot": "phone",    "cast": {},                                          "ui": ["tradeWindow value +.9", "DECLINE"], "sfx": ["click", "error"], "caption": "DECLINED", "snap": 22.0 },
+    { "id": "subscribe","act": 3, "t0": 24.0, "t1": 28.0, "location": "patchPark", "mood": "day",     "shot": "medium",   "cast": { "pip": "cheer, star eyes" },            "ui": ["subscribeButton", "patchMark sewn on hoodie"], "sfx": ["click", "sparkle"], "caption": "subscribes", "snap": 25.5 },
+    { "id": "void",     "act": 4, "t0": 28.0, "t1": 31.0, "location": "voidServer","mood": "night",   "shot": "wide",     "cast": { "pip": "sit, sad", "hollow": "background" }, "ui": ["hudChip FRIENDS ONLINE 0"], "sfx": ["music drop -> piano"], "caption": "alone", "snap": 29.5 },
+    { "id": "turn",     "act": 4, "t0": 31.0, "t1": 35.0, "location": "pipRoom",   "mood": "night",   "shot": "close-up", "cast": { "pip": "hold drawing, tears well" },     "ui": [],                         "sfx": ["paper"],          "caption": "she just", "snap": 33.0 },
+    { "id": "sorry",    "act": 4, "t0": 35.0, "t1": 39.0, "location": "pipRoom",   "mood": "night",   "shot": "close-up", "cast": { "mina": "sparkle eyes, tears" },         "ui": ["chatLog 1 line"],         "sfx": ["type"],           "caption": "wanna play?", "snap": 37.0 },
+    { "id": "payoff",   "act": 5, "t0": 39.0, "t1": 43.0, "location": "backyard",  "mood": "evening", "shot": "wide",     "cast": { "pip": "hug", "mina": "hug", "button": "beg" }, "ui": ["patchNotes v2.0 known:1"], "sfx": ["sparkle"], "caption": "big brother", "snap": 41.0 },
+    { "id": "twist",    "act": 5, "t0": 43.0, "t1": 45.5, "location": "kitchen",   "mood": "day",     "shot": "medium",   "cast": { "mom": "phone, smug" },                "ui": ["notifyToast MomBoss banned PatchPlays"], "sfx": ["1 s silence", "ding"], "caption": "bedtime.", "snap": 44.2 },
+    { "id": "loop",     "act": 5, "t0": 45.5, "t1": 46.5, "location": "pipRoom",   "mood": "evening", "shot": "close-up", "cast": { "mina": "smug" },                        "ui": ["rewindCard"],             "sfx": ["rewind"],         "caption": "",        "snap": 46.0 }
+  ]
+}
