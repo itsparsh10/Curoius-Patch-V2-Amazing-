@@ -36,7 +36,7 @@ Needs ffmpeg, Node 18+, Python 3.9+.
 ## Steps
 1. **Script.** If the user gives a voiceover, transcribe it first (`"$PY" "$KIT/words.py" <file>`) and use those exact words as `script.json`. Otherwise write one: a "What if..." hook with a reward or rule, `Day 1 / Day 2 / Day 3 / Day 4` escalation, a twist where the rule backfires, one "everyone who subscribes gets..." beat, a "Comment X if..." line, and a 1-2 line punchline that loops back to the hook. About 2.2 words a second: 100 to 130 words for 45 to 58 s. Short sentences; characters' lines are their own sentences. Show it to the user before animating.
 2. **Folder.** `cp -R "$ENGINE/template" <reel>` (`<reel>` must not exist), then replace `script.json`.
-3. **Voice + timings.** `cd <reel>`, convert the take (`ffmpeg -y -i <take> -ac 1 -ar 44100 audio/vo.wav`), then `"$PY" "$ENGINE/tools/align.py"`. It prints every word with its time. Free voice instead: `bash "$ENGINE/make.sh" <reel> kokoro` once.
+3. **Voice + timings.** `cd <reel>`, convert the take (`ffmpeg -y -i <take> -ac 1 -ar 44100 audio/vo.wav`), then `"$PY" "$ENGINE/tools/align.py"`. It prints every word with its time.
 4. **Shots.** Rewrite `web/shots.js`. Keep the header blocks and replace the shots:
    - Time everything with `at('word', n)` (start of the n-th occurrence) and `LINE(i)`, never raw seconds, so a re-recorded take re-times itself. A word with a typo in `at()` throws an error with the word in it.
    - One shot per sentence or beat, mostly 1 to 3 s, cutting about 0.08 s before the first word. Hook in action on frame 1.

@@ -65,11 +65,9 @@ Use this whenever the user provides a **voiceover file** (`.m4a`/`.mp3`/`.wav`) 
    ```
 2. **Script & Voiceover.**
    - Write `<reel>/script.json` as a list of sentences (~2.5 words/sec, ~120–150 words for 50–58 s).
-   - Either pass the user's voiceover file to `make.sh` or let Kokoro generate it:
+   - Convert the user's voiceover file or pass it directly to `make.sh`:
      ```bash
-     PY="$KIT/.venv/bin/python"
-     # Option A (user audio): ffmpeg -y -i <take.m4a> -ac 1 -ar 44100 <reel>/audio/vo.wav
-     # Option B (Kokoro TTS): (cd <reel> && "$PY" "$SKILL_DIR/../stick-figure/engine/tools/tts_kokoro.py" am_michael 1.15 && cp audio/vo_kokoro.wav audio/vo.wav)
+     ffmpeg -y -i <take.m4a> -ac 1 -ar 44100 <reel>/audio/vo.wav
      ```
 3. **Timings & Captions.**
    ```bash
@@ -88,7 +86,7 @@ Use this whenever the user provides a **voiceover file** (`.m4a`/`.mp3`/`.wav`) 
    Inspect `stills/*.png` before running the full render.
 6. **Render Final Reel.**
    ```bash
-   bash "$SKILL_DIR/engine/make.sh" <reel> [kokoro | path/to/vo.m4a]
+   bash "$SKILL_DIR/engine/make.sh" <reel> [path/to/vo.m4a]
    ```
    Outputs `<reel>/<name>.mp4` (1080×1920, 30 fps, `-14 LUFS` audio with ducked music + SFX) and `<reel>/<name>.sheet.jpg`.
 

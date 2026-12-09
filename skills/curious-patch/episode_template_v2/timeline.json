@@ -1,0 +1,526 @@
+{
+ "title": "What If Your MOM Had a Real-Life DELETE Button?",
+ "engine": "curious-patch v2",
+ "duration_s": 37.62,
+ "emotion": "comedy: power you want, then lose",
+ "want_vs_risk": "Pip wants the chores gone; he risks the one thing he loves (his tablet)",
+ "story_prop": {
+  "name": "delete remote",
+  "behaviour": [
+   "press DELETE (red)",
+   "press UNDO (blue)",
+   "hand-to-hand transfer Mom\u2192Pip, Mina\u2192Mom",
+   "deletes itself"
+  ]
+ },
+ "voices": {
+  "narrator": "am_michael",
+  "pip": "am_echo +24% pitch",
+  "mom": "af_heart",
+  "mina": "af_nova +28% pitch"
+ },
+ "beats": [
+  {
+   "id": "hook",
+   "act": 1,
+   "t0": 0,
+   "t1": 2.75,
+   "shots": [
+    1,
+    2,
+    3
+   ]
+  },
+  {
+   "id": "homework",
+   "act": 1,
+   "t0": 2.75,
+   "t1": 6.43,
+   "shots": [
+    4,
+    5,
+    6,
+    7
+   ]
+  },
+  {
+   "id": "socks",
+   "act": 2,
+   "t0": 6.43,
+   "t1": 8.47,
+   "shots": [
+    8
+   ]
+  },
+  {
+   "id": "room",
+   "act": 2,
+   "t0": 8.47,
+   "t1": 10.18,
+   "shots": [
+    9,
+    10
+   ]
+  },
+  {
+   "id": "screen time",
+   "act": 3,
+   "t0": 10.18,
+   "t1": 13.46,
+   "shots": [
+    11,
+    12,
+    13
+   ]
+  },
+  {
+   "id": "tablet deleted",
+   "act": 3,
+   "t0": 13.46,
+   "t1": 16.0,
+   "shots": [
+    14,
+    15
+   ]
+  },
+  {
+   "id": "pip panics",
+   "act": 3,
+   "t0": 16.0,
+   "t1": 17.78,
+   "shots": [
+    16,
+    17
+   ]
+  },
+  {
+   "id": "undo",
+   "act": 3,
+   "t0": 17.78,
+   "t1": 19.95,
+   "shots": [
+    18,
+    19
+   ]
+  },
+  {
+   "id": "consequences",
+   "act": 4,
+   "t0": 19.95,
+   "t1": 24.75,
+   "shots": [
+    20,
+    21,
+    22,
+    23
+   ]
+  },
+  {
+   "id": "reaction",
+   "act": 4,
+   "t0": 24.75,
+   "t1": 26.64,
+   "shots": [
+    24
+   ]
+  },
+  {
+   "id": "mina's plan",
+   "act": 5,
+   "t0": 26.64,
+   "t1": 31.1,
+   "shots": [
+    25,
+    26,
+    27
+   ]
+  },
+  {
+   "id": "twist",
+   "act": 5,
+   "t0": 31.1,
+   "t1": 35.47,
+   "shots": [
+    28,
+    29,
+    30,
+    31
+   ]
+  },
+  {
+   "id": "ending",
+   "act": 5,
+   "t0": 35.47,
+   "t1": 37.62,
+   "shots": [
+    32,
+    33
+   ]
+  }
+ ],
+ "shots": [
+  {
+   "n": 1,
+   "t0": 0,
+   "t1": 0.46,
+   "camera": "ecu insert",
+   "action": "Mom's thumb slams DELETE",
+   "vfx": "remote press, impact flash",
+   "acting": "remoteInsert",
+   "vo": "What if your",
+   "snap": 0.28
+  },
+  {
+   "n": 2,
+   "t0": 0.46,
+   "t1": 1.1,
+   "camera": "low angle",
+   "action": "Mom aims the remote",
+   "vfx": "red glow",
+   "acting": "aim",
+   "vo": "mom had a",
+   "snap": 0.84
+  },
+  {
+   "n": 3,
+   "t0": 1.1,
+   "t1": 2.75,
+   "camera": "ms + punch",
+   "action": "red lock lands on Pip",
+   "vfx": "reticle, bigGasp",
+   "acting": "gaming\u2192bigGasp",
+   "vo": "real-life delete button?",
+   "snap": 2.09
+  },
+  {
+   "n": 4,
+   "t0": 2.75,
+   "t1": 3.88,
+   "camera": "insert",
+   "action": "homework on the desk",
+   "vfx": "reticle HOMEWORK",
+   "acting": "",
+   "vo": "First, she deletes your",
+   "snap": 3.43
+  },
+  {
+   "n": 5,
+   "t0": 3.88,
+   "t1": 4.59,
+   "camera": "insert",
+   "action": "homework dissolves",
+   "vfx": "pixelDissolve, DELETED slam",
+   "acting": "",
+   "vo": "homework.",
+   "snap": 4.31
+  },
+  {
+   "n": 6,
+   "t0": 4.59,
+   "t1": 5.07,
+   "camera": "cu",
+   "action": "Wait...",
+   "vfx": "doubleTake",
+   "acting": "doubleTake",
+   "vo": "Wait...",
+   "snap": 4.88
+  },
+  {
+   "n": 7,
+   "t0": 5.07,
+   "t1": 6.43,
+   "camera": "low angle",
+   "action": "this is amazing!",
+   "vfx": "sparkles",
+   "acting": "fistPump",
+   "vo": "this is amazing!",
+   "snap": 5.89
+  },
+  {
+   "n": 8,
+   "t0": 6.43,
+   "t1": 8.47,
+   "camera": "floor level",
+   "action": "socks vanish, Button confused",
+   "vfx": "reticle x2, dissolve, '?'",
+   "acting": "dog stand",
+   "vo": "Then she deletes your dirty socks.",
+   "snap": 7.65
+  },
+  {
+   "n": 9,
+   "t0": 8.47,
+   "t1": 9.44,
+   "camera": "wide",
+   "action": "the messy room",
+   "vfx": "",
+   "acting": "aim / shrug",
+   "vo": "Your messy room?",
+   "snap": 9.05
+  },
+  {
+   "n": 10,
+   "t0": 9.44,
+   "t1": 10.18,
+   "camera": "wide + shake",
+   "action": "Gone! room goes spotless",
+   "vfx": "red shockwave, mess dissolve",
+   "acting": "buttonPress / recoil\u2192cheer",
+   "vo": "Gone!",
+   "snap": 9.88
+  },
+  {
+   "n": 11,
+   "t0": 10.18,
+   "t1": 11.18,
+   "camera": "ots",
+   "action": "over Mom's shoulder: Pip gaming",
+   "vfx": "",
+   "acting": "gaming",
+   "vo": "But then she sees your",
+   "snap": 10.78
+  },
+  {
+   "n": 12,
+   "t0": 11.18,
+   "t1": 12.18,
+   "camera": "device pov",
+   "action": "screen time climbs to 18h",
+   "vfx": "screenTimeScreen",
+   "acting": "",
+   "vo": "screen time.",
+   "snap": 11.78
+  },
+  {
+   "n": 13,
+   "t0": 12.18,
+   "t1": 13.46,
+   "camera": "cu + punch",
+   "action": "Eighteen hours?!",
+   "vfx": "counterChip danger",
+   "acting": "recoil\u2192hipsAngry",
+   "vo": "Eighteen hours?!",
+   "snap": 12.95
+  },
+  {
+   "n": 14,
+   "t0": 13.46,
+   "t1": 14.35,
+   "camera": "ecu insert",
+   "action": "One tap",
+   "vfx": "remote press",
+   "acting": "",
+   "vo": "One tap.",
+   "snap": 13.99
+  },
+  {
+   "n": 15,
+   "t0": 14.35,
+   "t1": 16.0,
+   "camera": "ms",
+   "action": "tablet dissolves out of his hands",
+   "vfx": "reticle, pixelDissolve",
+   "acting": "gaming\u2192gasp",
+   "vo": "Your tablet disappears.",
+   "snap": 15.34
+  },
+  {
+   "n": 16,
+   "t0": 16.0,
+   "t1": 16.52,
+   "camera": "ecu + shake",
+   "action": "MOM!",
+   "vfx": "",
+   "acting": "panic",
+   "vo": "Mom!",
+   "snap": 16.31
+  },
+  {
+   "n": 17,
+   "t0": 16.52,
+   "t1": 17.78,
+   "camera": "two-shot",
+   "action": "My Roblox! Mom holds it away",
+   "vfx": "",
+   "acting": "holdOut / reach",
+   "vo": "My Roblox!",
+   "snap": 17.28
+  },
+  {
+   "n": 18,
+   "t0": 17.78,
+   "t1": 18.78,
+   "camera": "two-shot + punch",
+   "action": "Pip grabs the remote",
+   "vfx": "hand-to-hand transfer",
+   "acting": "grab\u2192holdRemote",
+   "vo": "You grab the button and",
+   "snap": 18.38
+  },
+  {
+   "n": 19,
+   "t0": 18.78,
+   "t1": 19.95,
+   "camera": "ecu insert",
+   "action": "thumb on UNDO",
+   "vfx": "blue flash",
+   "acting": "",
+   "vo": "press undo.",
+   "snap": 19.48
+  },
+  {
+   "n": 20,
+   "t0": 19.95,
+   "t1": 21.79,
+   "camera": "wide + shake",
+   "action": "everything flies back",
+   "vfx": "blue shockwave, rebuild",
+   "acting": "buttonPress\u2192cheer",
+   "vo": "Everything comes flying back!",
+   "snap": 21.05
+  },
+  {
+   "n": 21,
+   "t0": 21.79,
+   "t1": 22.59,
+   "camera": "ms",
+   "action": "tablet flies back into his hands",
+   "vfx": "smear",
+   "acting": "reach\u2192gaming",
+   "vo": "Your tablet.",
+   "snap": 22.27
+  },
+  {
+   "n": 22,
+   "t0": 22.59,
+   "t1": 23.47,
+   "camera": "ms",
+   "action": "socks rain down, Button begs",
+   "vfx": "fallBounce x5",
+   "acting": "idle\u2192recoil",
+   "vo": "Your socks.",
+   "snap": 23.12
+  },
+  {
+   "n": 23,
+   "t0": 23.47,
+   "t1": 24.75,
+   "camera": "low angle + shake",
+   "action": "homework tower slams down",
+   "vfx": "fallBounce, dust, THUD!",
+   "acting": "idle\u2192recoil",
+   "vo": "Even your homework.",
+   "snap": 24.24
+  },
+  {
+   "n": 24,
+   "t0": 24.75,
+   "t1": 26.64,
+   "camera": "cu push-in",
+   "action": "Wait... not the homework!",
+   "vfx": "",
+   "acting": "doubleTake\u2192facepalm",
+   "vo": "Wait... not the homework!",
+   "snap": 25.88
+  },
+  {
+   "n": 25,
+   "t0": 26.64,
+   "t1": 27.82,
+   "camera": "wide",
+   "action": "Mina sneaks in",
+   "vfx": "",
+   "acting": "sneak",
+   "vo": "Then Mina quietly",
+   "snap": 27.35
+  },
+  {
+   "n": 26,
+   "t0": 27.82,
+   "t1": 29.06,
+   "camera": "close",
+   "action": "Mina picks up the remote",
+   "vfx": "pick up \u2192 hand",
+   "acting": "pickUp",
+   "vo": "picks up the remote.",
+   "snap": 28.56
+  },
+  {
+   "n": 27,
+   "t0": 29.06,
+   "t1": 31.1,
+   "camera": "mcu",
+   "action": "Can I delete bedtime?",
+   "vfx": "bedtime clock + reticle",
+   "acting": "holdRemote",
+   "vo": "Can I delete bedtime?",
+   "snap": 30.28
+  },
+  {
+   "n": 28,
+   "t0": 31.1,
+   "t1": 32.56,
+   "camera": "low angle push",
+   "action": "Mom smiles",
+   "vfx": "",
+   "acting": "smugArms",
+   "vo": "Mom smiles.",
+   "snap": 31.98
+  },
+  {
+   "n": 29,
+   "t0": 32.56,
+   "t1": 33.27,
+   "camera": "two-shot",
+   "action": "Nice try. Mom takes the remote",
+   "vfx": "hand-to-hand transfer",
+   "acting": "grab / holdOut\u2192embarrassed",
+   "vo": "Nice try.",
+   "snap": 32.99
+  },
+  {
+   "n": 30,
+   "t0": 33.27,
+   "t1": 34.19,
+   "camera": "insert",
+   "action": "remote turned on itself",
+   "vfx": "reticle REMOTE",
+   "acting": "",
+   "vo": "And deletes the",
+   "snap": 33.82
+  },
+  {
+   "n": 31,
+   "t0": 34.19,
+   "t1": 35.47,
+   "camera": "ms",
+   "action": "the remote deletes itself",
+   "vfx": "pixelDissolve, poof",
+   "acting": "buttonPress\u2192smugArms",
+   "vo": "delete button.",
+   "snap": 34.96
+  },
+  {
+   "n": 32,
+   "t0": 35.47,
+   "t1": 36.87,
+   "camera": "wide",
+   "action": "silent button: empty hands",
+   "vfx": "",
+   "acting": "smugArms / shrug / sad",
+   "vo": "",
+   "snap": 36.31
+  },
+  {
+   "n": 33,
+   "t0": 36.87,
+   "t1": 37.62,
+   "camera": "insert",
+   "action": "REWIND to frame 1",
+   "vfx": "rewindCard",
+   "acting": "",
+   "vo": "",
+   "snap": 37.32
+  }
+ ]
+}

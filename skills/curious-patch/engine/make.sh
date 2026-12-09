@@ -1,6 +1,6 @@
 #!/usr/bin/env bash
 # Curious Patch: build an episode end to end: voice -> word timings -> sound cues -> music + SFX mix -> picture -> <reel>/<name>.mp4
-#   make.sh <reel-folder> [path/to/voiceover.mp3|wav|m4a | kokoro]
+#   make.sh <reel-folder> [path/to/voiceover.mp3|wav|m4a]
 #   make.sh ~/reels/mom ~/Downloads/take.mp3   # your own recording (ElevenLabs export etc.)
 #   make.sh ~/reels/mom                        # reuse audio/vo.wav
 #   AUDIO_ONLY=1 make.sh ~/reels/mom           # remix the sound only, reuse the last picture
@@ -8,7 +8,7 @@
 set -euo pipefail
 ENGINE="$(cd "$(dirname "${BASH_SOURCE[0]}")" && pwd)"
 KIT="$(cd "$ENGINE/../../../kit" && pwd)"; RS="$(cd "$ENGINE/../../roblox-story/engine" && pwd)"
-DIR="$(cd "${1:?usage: make.sh <reel-folder> [voice file | kokoro]}" && pwd)"
+DIR="$(cd "${1:?usage: make.sh <reel-folder> [voice file]}" && pwd)"
 VOICE="${2:-keep}"; WORKERS="${WORKERS:-4}"
 PY="$KIT/.venv/bin/python"
 [ -x "$PY" ] || { echo "voice tools missing: run  bash $KIT/setup.sh --voice"; exit 1; }
@@ -16,25 +16,25 @@ export NODE_PATH="$KIT/node_modules"
 NAME="$(basename "$DIR")"
 cd "$DIR"; mkdir -p audio web
 # engine code: refresh the shared libraries, keep the reel's own shots.js
-for f in lib.js rig.js env.js props.js ui.js fx.js main.js index.html; do cp "$ENGINE/web/$f" web/; done   # brand engine is always refreshed; shots.js is the episode's own
+for f in lib.js rig.js actions.js env.js camera.js world2.js props.js ui.js fx.js vfx.js main.js index.html; do cp "$ENGINE/web/$f" web/; done   # brand engine is always refreshed; shots.js is the episode's own
 [ -d web/fonts ] || cp -R "$ENGINE/web/fonts" web/; cp "$ENGINE/web/fonts/"* web/fonts/
 echo "== voice: $VOICE"
 case "$VOICE" in
-  keep)   [ -f audio/vo.wav ] || { echo "no audio/vo.wav: pass a voice file or 'kokoro'"; exit 1; } ;;
-  kokoro) "$PY" "$RS/../../stick-figure/engine/tools/tts_kokoro.py" am_michael 1.1 && mv audio/vo_kokoro.wav audio/vo_raw.wav
-          ffmpeg -nostdin -v error -y -i audio/vo_raw.wav -ac 1 -ar 44100 -af "silenceremove=start_periods=1:start_threshold=-45dB,areverse,silenceremove=start_periods=1:start_threshold=-45dB,areverse" audio/vo.wav ;;
+  keep)   [ -f audio/vo.wav ] || { echo "no audio/vo.wav: pass a voice file"; exit 1; } ;;
   *)      ffmpeg -nostdin -v error -y -i "$VOICE" -ac 1 -ar 44100 -af "silenceremove=start_periods=1:start_threshold=-45dB,areverse,silenceremove=start_periods=1:start_threshold=-45dB,areverse" audio/vo.wav ;;
 esac
 echo "== word timings + lip sync"
 "$PY" "$RS/tools/align.py" audio/vo.wav
 echo "== sound cues"
 node "$ENGINE/tools/render.js" cues
+echo "== qa checks"
+node "$ENGINE/tools/qa.js"
 echo "== music + sfx mix"
 "$PY" "$RS/tools/audio.py"
 if [ "${AUDIO_ONLY:-0}" != "1" ] || [ ! -f silent.mp4 ]; then
   N=$(python3 -c "import json;print(json.load(open('audio/cues.json'))['shots'])")
   echo "== rendering $N shots with $WORKERS workers"
-  rm -rf seg; mkdir -p seg; pids=()
+  SCR="${TMPDIR:-/tmp}/curious-patch-seg/$(basename "$PWD")"; rm -rf seg "$SCR"; mkdir -p "$SCR"; ln -s "$SCR" seg; pids=()
   for ((w = 0; w < WORKERS; w++)); do
     ids=""; for ((i = w; i < N; i += WORKERS)); do ids="${ids:+$ids,}$i"; done
     [ -n "$ids" ] && { node "$ENGINE/tools/render.js" segments "$ids" > "seg/log$w.txt" 2>&1 & pids+=($!); }

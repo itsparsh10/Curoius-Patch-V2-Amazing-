@@ -1,0 +1,18 @@
+{
+ "title": "What If Your MOM Had a Real-Life DELETE Button?",
+ "engine": "curious-patch v2",
+ "voice": "ElevenLabs (user-provided)",
+ "beats": [
+  { "id": "hook", "act": 1, "shots": [1, 2, 3], "vo": "WAIT! Did you just DELETE my homework?" },
+  { "id": "socks", "act": 2, "shots": [4, 5, 6], "vo": "Watch this. Dirty socks? Gone." },
+  { "id": "messy_room", "act": 2, "shots": [7, 8, 9], "vo": "Messy room? Spotless! Mom, you're the BEST!" },
+  { "id": "screen_time", "act": 3, "shots": [10, 11, 12], "vo": "But then she checks your screen time. 18 HOURS of Roblox?!" },
+  { "id": "tablet_deleted", "act": 3, "shots": [13, 14, 15], "vo": "WAIT, NO! One click. Tablet deleted." },
+  { "id": "pip_fights_back", "act": 3, "shots": [16, 17, 18], "vo": "UNDO! UNDO!" },
+  { "id": "everything_returns", "act": 4, "shots": [19, 20, 21], "vo": "Everything comes flying back. Your tablet, your socks..." },
+  { "id": "homework_disaster", "act": 4, "shots": [22, 23, 24], "vo": "...and a MOUNTAIN of homework! NOT THE HOMEWORK!" },
+  { "id": "mina_loophole", "act": 5, "shots": [25, 26, 27], "vo": "Can I delete bedtime?" },
+  { "id": "mom_wins", "act": 5, "shots": [28, 29, 30], "vo": "Nice try. She deletes the delete button." },
+  { "id": "ending", "act": 5, "shots": [31, 32, 33], "vo": "I should have stopped at the homework." }
+ ]
+}

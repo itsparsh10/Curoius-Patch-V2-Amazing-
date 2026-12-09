@@ -1,11 +1,10 @@
 #!/usr/bin/env bash
 # End-to-end Roblox story reel builder:
-#   make.sh <reel-folder> [kokoro | path/to/voiceover.m4a]
+#   make.sh <reel-folder> [path/to/voiceover.m4a]
 set -euo pipefail
 ENGINE="$(cd "$(dirname "${BASH_SOURCE[0]}")" && pwd)"
 KIT="$(cd "$ENGINE/../../../kit" && pwd)"
-STICK_TTS="$ENGINE/../../stick-figure/engine/tools/tts_kokoro.py"
-DIR="$(cd "${1:?usage: make.sh <reel-folder> [kokoro|file]}" && pwd)"
+DIR="$(cd "${1:?usage: make.sh <reel-folder> [file]}" && pwd)"
 VOICE="${2:-keep}"
 PY="$KIT/.venv/bin/python"
 [ -x "$PY" ] || { echo "voice tools missing: run bash $KIT/setup.sh --voice"; exit 1; }
@@ -21,13 +20,7 @@ ln -sfn "$KIT/fonts" fonts
 echo "== voice: $VOICE"
 case "$VOICE" in
   keep)
-    [ -f audio/vo.wav ] || {
-      [ -f audio/vo_kokoro.wav ] || "$PY" "$STICK_TTS" am_michael 1.15
-      cp audio/vo_kokoro.wav audio/vo.wav
-    } ;;
-  kokoro)
-    "$PY" "$STICK_TTS" am_michael 1.15
-    cp audio/vo_kokoro.wav audio/vo.wav ;;
+    [ -f audio/vo.wav ] || { echo "no audio/vo.wav: pass a voice file"; exit 1; } ;;
   *)
     ffmpeg -v error -y -i "$VOICE" -ac 1 -ar 44100 audio/vo.wav ;;
 esac

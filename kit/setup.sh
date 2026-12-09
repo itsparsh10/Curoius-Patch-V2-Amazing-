@@ -2,7 +2,7 @@
 # One-time setup for the animation skills: checks ffmpeg and Node, installs three.js + Playwright into kit/node_modules,
 # fetches GSAP and warms up HyperFrames. Safe to run again.
 #   bash kit/setup.sh            # enough for every quick skill and the two engines' pictures
-#   bash kit/setup.sh --voice    # also makes kit/.venv with the free voice (Kokoro) and word timings (Parakeet), ~1 GB of models
+#   bash kit/setup.sh --voice    # also makes kit/.venv with word timings (Parakeet)
 set -euo pipefail
 KIT="$(cd "$(dirname "${BASH_SOURCE[0]}")" && pwd)"
 say() { printf '\033[1m%s\033[0m\n' "$*"; }
@@ -32,12 +32,10 @@ if [ "${1:-}" = "--voice" ] || [ "${1:-}" = "--stick" ]; then
     "$PY" -m venv "$KIT/.venv"
   fi
   "$KIT/.venv/bin/python" -m pip install -q --upgrade pip
-  "$KIT/.venv/bin/python" -m pip install -q numpy scipy soundfile kokoro-onnx sherpa-onnx
+  "$KIT/.venv/bin/python" -m pip install -q numpy scipy soundfile sherpa-onnx
   M="$KIT/models"
   mkdir -p "$M"
-  say "downloading the voice and word-timing models (about 1 GB, once)"
-  [ -s "$M/kokoro-v1.0.onnx" ] || curl -fL -o "$M/kokoro-v1.0.onnx" https://github.com/thewh1teagle/kokoro-onnx/releases/download/model-files-v1.0/kokoro-v1.0.onnx
-  [ -s "$M/voices-v1.0.bin" ] || curl -fL -o "$M/voices-v1.0.bin" https://github.com/thewh1teagle/kokoro-onnx/releases/download/model-files-v1.0/voices-v1.0.bin
+  say "downloading the word-timing model (once)"
   if ! ls -d "$M"/sherpa-onnx-nemo-parakeet* >/dev/null 2>&1; then
     curl -fL -o "$M/p.tar.bz2" https://github.com/k2-fsa/sherpa-onnx/releases/download/asr-models/sherpa-onnx-nemo-parakeet-tdt-0.6b-v2-int8.tar.bz2
     (cd "$M" && tar xjf p.tar.bz2 && rm p.tar.bz2)

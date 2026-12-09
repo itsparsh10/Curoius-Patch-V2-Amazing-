@@ -1,0 +1,18 @@
+total 35.53s
+{'i': 0, 'who': 'narrator', 'text': 'What if your mom had a real-life delete button?', 'start': 0.0, 'dur': 2.549}
+{'i': 1, 'who': 'narrator', 'text': 'First, she deletes your homework.', 'start': 2.769, 'dur': 1.708}
+{'i': 2, 'who': 'pip', 'text': 'Wait... this is amazing!', 'start': 4.577, 'dur': 1.638}
+{'i': 3, 'who': 'narrator', 'text': 'Then she deletes your dirty socks.', 'start': 6.515, 'dur': 1.925}
+{'i': 4, 'who': 'narrator', 'text': 'Your messy room? Gone!', 'start': 8.54, 'dur': 1.388}
+{'i': 5, 'who': 'narrator', 'text': 'But then she sees your screen time.', 'start': 10.328, 'dur': 1.829}
+{'i': 6, 'who': 'mom', 'text': 'Eighteen hours?!', 'start': 12.256, 'dur': 0.917}
+{'i': 7, 'who': 'narrator', 'text': 'One tap. Your tablet disappears.', 'start': 13.573, 'dur': 2.245}
+{'i': 8, 'who': 'pip', 'text': 'Mom! My Roblox!', 'start': 16.118, 'dur': 1.483}
+{'i': 9, 'who': 'narrator', 'text': 'You grab the button and press undo.', 'start': 17.852, 'dur': 1.961}
+{'i': 10, 'who': 'narrator', 'text': 'Everything comes flying back! Your tablet. Your socks. Even your homework.', 'start': 19.913, 'dur': 4.658}
+{'i': 11, 'who': 'pip', 'text': 'Wait... not the homework!', 'start': 24.871, 'dur': 1.415}
+{'i': 12, 'who': 'narrator', 'text': 'Then Mina quietly picks up the remote.', 'start': 26.736, 'dur': 2.216}
+{'i': 13, 'who': 'mina', 'text': 'Can I delete bedtime?', 'start': 29.052, 'dur': 1.689}
+{'i': 14, 'who': 'narrator', 'text': 'Mom smiles.', 'start': 31.241, 'dur': 1.084}
+{'i': 15, 'who': 'mom', 'text': 'Nice try.', 'start': 32.625, 'dur': 0.778}
+{'i': 16, 'who': 'narrator', 'text': 'And deletes the delete button.', 'start': 33.554, 'dur': 1.573}

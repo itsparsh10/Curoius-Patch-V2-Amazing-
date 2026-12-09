@@ -21,6 +21,8 @@ const fs = require('fs');
     const c = await page.evaluate(() => ({ cues: allCues(), dur: DUR, shots: SHOT_SPANS.length }));
     fs.writeFileSync('audio/cues.json', JSON.stringify(c));
     console.log(c.cues.length, 'cues, duration', c.dur.toFixed(2));
+  } else if (mode === 'spans') {
+    const sp = await page.evaluate(() => window.SHOT_SPANS); fs.writeFileSync('audio/spans.json', JSON.stringify(sp)); console.log(sp.length, 'shots');
   } else if (mode === 'stills') {
     const times = process.argv[3].split(',').map(Number);
     fs.mkdirSync('stills', { recursive: true });

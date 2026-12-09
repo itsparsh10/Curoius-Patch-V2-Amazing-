@@ -120,7 +120,7 @@ function allCues() {
   return c.sort((a, b) => a[0] - b[0]);
 }
 window.renderFrame = renderFrame; window.TOTAL_FRAMES = TOTAL_FRAMES; window.DUR = DUR;
-window.SHOT_SPANS = SHOTS.map(s => [s.start, s.end]); window.allCues = allCues;
+window.SHOT_SPANS = SHOTS.map(s => [s.start, s.end]); window.allCues = allCues; window.CHUNKS = CHUNKS;
 window.grab = (q = .93) => canvas.toDataURL('image/jpeg', q);
 // live preview: index.html?t=12.3 shows one frame; no param plays it
 (() => {

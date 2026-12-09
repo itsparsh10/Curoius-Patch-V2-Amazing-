@@ -1,5 +1,7 @@
 # 06 · Production: one episode, start to finish
 
+> **V2 overrides:** pacing (25–32 shots, 0.8–1.6 s each), the subscribe and day-card rules, and the QA gate order are in `bible/07_ENGINE_V2.md §6`. Where this file and bible 07 disagree, bible 07 wins. The reference V2 episode is `reels/ep02_mom_delete/` (timeline.json → web/shots.js).
+
 ## Episode folder (copy `episode_template/`)
 ```
 <episode>/
@@ -14,7 +16,7 @@
 ```
 
 ## timeline.json
-Write it **before** shots.js. One beat per row, 13–16 beats for 42–48 s:
+Write it **before** shots.js. V2 schema (see `reels/ep02_mom_delete/timeline.json`): `beats[]` = {id, act, t0, t1, shots[]} and `shots[]` = {n, t0, t1, camera, action, vfx, acting, vo, snap}. Plus top-level `story_prop` and `voices`. 10–14 beats, 25–32 shots for 35–42 s. The V1 per-beat form below still works with snaps.sh:
 `{id, act (1–5), t0, t1, location, mood, shot: close-up|medium|wide|phone, cast: {who: "pose, face"}, ui: [...], sfx: [...], caption, snap}`.
 Top level: `title, emotion, want_vs_risk, bug {where, what, label}, hollow {where, s}, patch_notes_version`.
 Once the voice is aligned, set each beat's `t0` to the word that starts it and switch `T('id')` in shots.js to `at('word', n)`.
@@ -28,7 +30,7 @@ Once the voice is aligned, set each beat's `t0` to the word that starts it and s
 6. **Scene + UI list:** 4–5 sets from bible/03, 2–3 UI elements from bible/04, plus the bug and the h0llow spot.
 7. **Acting sheet:** a face for every beat, changing at least every 1.5 s. The speaker gets `talk`.
 8. **Camera + depth:** about 70% locked camera with FG depth. Zoom only on realisations. Close-ups for emotion, wides for jokes.
-9. **Voice:** clean TTS (no speaker labels). Trim pauses over 0.13 s. `align.py` → words.js.
+9. **Voice:** user-supplied voiceover recording (no speaker labels). Trim pauses over 0.13 s. `align.py` → words.js.
 10. **Sound:** upbeat bed → soft piano on the turn → 1 s silence before the twist. A UI sound on every click.
 11. **QA gate:** `bash engine/tools/snaps.sh`, then check `<episode>.snaps.jpg`:
     - [ ] no UI over eyes or mouth · captions in lower-third safe band (`capY`), no stray quotes

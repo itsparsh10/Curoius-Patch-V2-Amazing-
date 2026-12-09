@@ -51,10 +51,11 @@ const LINE = (i, which = 's') => { const ws = WORDS.filter(w => w.line === i); r
 const ampAt = t => { const i = Math.round(t * FPS); return AMP[clamp(i, 0, AMP.length - 1)] || 0; };
 // ---------- camera: cam = {x, y, z, r}; p = parallax depth (0 = fixed sky, 1 = subject plane) ----------
 function applyCam(ctx, cam, p = 1) {
-  const z = 1 + ((cam.z || 1) - 1) * p;
+  // V2: cam.pitch (-1 low angle .. +1 high angle) shifts far layers vertically; cam.sx/sy = screen-space shake
+  const z = 1 + ((cam.z || 1) - 1) * p, py = (cam.pitch || 0) * 320 * (1 - Math.min(1, p));
   ctx.setTransform(1, 0, 0, 1, 0, 0);
-  ctx.translate(W / 2, H / 2); ctx.rotate((cam.r || 0) * p); ctx.scale(z, z);
-  ctx.translate(-(W / 2 + ((cam.x ?? 540) - 540) * p), -(H / 2 + ((cam.y ?? 960) - 960) * p));
+  ctx.translate(W / 2 + (cam.sx || 0), H / 2 + (cam.sy || 0)); ctx.rotate((cam.r || 0) * Math.min(1, p)); ctx.scale(z, z);
+  ctx.translate(-(W / 2 + ((cam.x ?? 540) - 540) * p), -(H / 2 + ((cam.y ?? 960) - 960) * p) + py);
 }
 const CAM0 = { x: 540, y: 960, z: 1, r: 0 };
 // ---------- primitives ----------
@@ -116,3 +117,13 @@ function layer(ctx, o, fn) {
 function stitch(ctx, drawPath, col = PAL.gold, lw = 5, dash = [16, 11], off = 0) {
   ctx.save(); drawPath(); ctx.setLineDash(dash); ctx.lineDashOffset = off; ctx.lineWidth = lw; ctx.strokeStyle = col; ctx.lineCap = 'round'; ctx.stroke(); ctx.restore();
 }
+
+// ---------- V2 helpers ----------
+const deg = r => r * 180 / Math.PI;
+const applyM = (ctx, m) => ctx.transform(m.a, m.b, m.c, m.d, m.e, m.f);
+const smooth = t => t * t * (3 - 2 * t);
+// deterministic 1D value noise (smooth), for idle micro-motion
+function vnoise(x, seed = 0) { const i = Math.floor(x), f = x - i, h = n => { const v = Math.sin((n + seed * 57.3) * 127.1) * 43758.5453; return v - Math.floor(v); }; return lerp(h(i), h(i + 1), smooth(f)) * 2 - 1; }
+// spring-like settle: overshoot then rest (for anticipation / recoil)
+const settle = (t, k = 7, f = 9) => t <= 0 ? 0 : 1 - Math.exp(-k * t) * Math.cos(f * t);
+const pulse = (t, t0, d) => t < t0 || t > t0 + d ? 0 : Math.sin((t - t0) / d * Math.PI);

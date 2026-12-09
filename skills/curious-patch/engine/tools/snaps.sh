@@ -4,7 +4,7 @@
 set -euo pipefail
 ENGINE="$(cd "$(dirname "${BASH_SOURCE[0]}")/.." && pwd)"; KIT="$(cd "$ENGINE/../../../kit" && pwd)"
 export NODE_PATH="$KIT/node_modules"
-for f in lib.js rig.js env.js props.js ui.js fx.js main.js index.html; do cp "$ENGINE/web/$f" web/; done
+for f in lib.js rig.js actions.js env.js camera.js world2.js props.js ui.js fx.js vfx.js main.js index.html; do cp "$ENGINE/web/$f" web/; done
 mkdir -p web/fonts && cp "$ENGINE/web/fonts/"* web/fonts/
 TIMES=$(python3 -c "import json;print(','.join(str(b.get('snap',(b['t0']+b['t1'])/2)) for b in json.load(open('timeline.json'))['beats']))")
 IDS=$(python3 -c "import json;print(' '.join(b['id'] for b in json.load(open('timeline.json'))['beats']))")

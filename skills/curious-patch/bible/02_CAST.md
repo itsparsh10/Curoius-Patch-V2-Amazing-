@@ -27,3 +27,6 @@ Background players: `CAST.p1..p4` and `CAST.noob`, all in brand colours.
 eyes: `normal wide angry sad happy closed squint star heart dizzy sparkle tired` · mouth: `smile soft smug flat frown wavy teeth zip o scream open grin laugh tongue openSad` · brows: `soft angry sad worried up one flat none` · flags: `tears (0..1), well (tears pooling), sweat, blush, anger, look:[x,y], talk`.
 Poses: `idle wave armsUp cheer hips point pointFwd crossed hold phone hug shrug panic think shy sit`, plus `walkPose(t)`, `lerpPose(a,b,k)` or raw `{aL,aR,lL,lR}`.
 Acting rule: a face changes at least every 1.5 s, and the speaker gets `face.talk = talk(t, s0, s1)`.
+
+## V2 acting
+Poses and faces in this file still work. For movement, give every character a `track` of actions (`bible/07 §2`). Signature moves: Pip does `doubleTake`, `fistPump` and `facepalm`. Mom does `smugArms`, `aim` and `buttonPress` with one brow up. Mina does `sneak` and `holdRemote` with sparkle eyes. Dad does `shrug` and laughs at his own jokes. Button does `stand`, `beg` and the tilted-head '?'.
